@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fresh, delicious and protein-rich oats bowls and healthy snacks from HealthyFitBowl.">
+
+  <title>HealthyFitBowl | Eat Healthy. Stay Fit.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+
+  <a class="brand" href="#home">
+    <span class="brand-mark">🌿</span>
+    <span>Healthy<span>Fit</span>Bowl</span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav class="main-nav" id="mainNav">
+    <a class="active" href="#home">Home</a>
+    <a href="#menu">Our Menu</a>
+    <a href="#locations"> locations</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+  <a class="header-order" href="#menu">
+    🛒 Order Now
+  </a>
+
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+  <div class="hero-copy">
+
+    <p class="eyebrow">
+      FRESH • HEALTHY • PROTEIN RICH
+    </p>
+
+    <h1>
+      Eat Healthy.<br>
+      Stay <em>Fit.</em>
+    </h1>
+
+    <p class="hero-text">
+      Delicious and nutritious food bowls made
+      with fresh ingredients for your healthy lifestyle.
+    </p>
+
+    <a class="primary-btn" href="#menu">
+      Explore Our Menu →
+    </a>
+
+  </div>
+
+  <div class="hero-photo"></div>
+
+</section>
+
+<section class="menu-section section-wrap" id="menu">
+
+  <div class="section-heading">
+
+    <p class="eyebrow">
+      ✦ OUR HEALTHY COLLECTION ✦
+    </p>
+
+    <h2>Our Menu</h2>
+
+    <p>
+      Fresh ingredients. Delicious taste. Better nutrition.
+    </p>
+
+  </div>
+
+  <div class="shop-layout">
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <aside class="cart-panel" id="cart">
+
+      <div class="cart-heading">
+        <span>🛒</span>
+        <h3>Your Cart</h3>
+        <span class="cart-count" id="cartCount">0</span>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">
+          Your cart is empty. Add a healthy bowl!
+        </p>
+      </div>
+
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+
+      <button class="whatsapp-btn" id="whatsappOrder">
+        ☏ Order on WhatsApp
+      </button>
+
+      <p class="cart-note">
+        Your order will open in WhatsApp for confirmation.
+      </p>
+
+    </aside>
+
+  </div>
+
+</section>
+
+<section class="benefits">
+
+  <div>
+    <span class="benefit-icon">🍃</span>
+    <p><strong>100% Natural</strong><br>Ingredients</p>
+  </div>
+
+  <div>
+    <span class="benefit-icon">💪</span>
+    <p><strong>High Protein</strong><br>Nutrition</p>
+  </div>
+
+  <div>
+    <span class="benefit-icon">💚</span>
+    <p><strong>Supports</strong><br>Healthy Lifestyle</p>
+  </div>
+
+  <div>
+    <span class="benefit-icon">🛵</span>
+    <p><strong>Fresh & Fast</strong><br>Delivery</p>
+  </div>
+
+</section>
+
+<section class="info-section section-wrap" id="locations">
+ 
+<section class="delivery-section section-wrap" id="locations">
+
+  <div class="section-heading">
+    <p class="eyebrow">FRESH FOOD AT YOUR DOORSTEP</p>
+    <h2>Our Delivery Locations</h2>
+    <p>HealthyFitBowl delivery available in these areas.</p>
+  </div>
+
+  <div class="delivery-grid">
+
+    <div class="delivery-card">
+      <span>📍</span>
+      <h3>Safilguda</h3>
+      <p>Delivery Available</p>
+    </div>
+
+    <div class="delivery-card">
+      <span>📍</span>
+      <h3>Neredmet</h3>
+      <p>Delivery Available</p>
+    </div>
+
+    <div class="delivery-card">
+      <span>📍</span>
+      <h3>Moulali</h3>
+      <p>Delivery Available</p>
+    </div>
+
+    <div class="delivery-card">
+      <span>📍</span>
+      <h3>Anandbagh</h3>
+      <p>Delivery Available</p>
+    </div>
+
+    <div class="delivery-card">
+      <span>📍</span>
+      <h3>Malkajgiri</h3>
+      <p>Delivery Available</p>
+    </div>
+
+  </div>
+
+</section><!-- CUSTOMER DETAILS -->
+<section class="customer-section section-wrap" id="customer-details">
+   <!-- CUSTOMER DETAILS -->
+<section class="customer-section section-wrap" id="customer-details">
+  <div class="section-heading">
+    <p class="eyebrow">PLACE YOUR ORDER</p>
+    <h2>Customer Details</h2>
+    <p>Enter your details to complete your order.</p>
+  </div>
+
+  <form class="customer-form">
+    <label for="orderName">Customer Name</label>
+    <input type="text" id="orderName" placeholder="Enter your name" required>
+
+    <label for="orderMobile">Mobile Number</label>
+    <input type="tel" id="orderMobile" placeholder="10-digit mobile number" maxlength="10" required>
+
+    <label for="orderAddress">Full Address</label>
+    <textarea id="orderAddress" placeholder="Enter your full delivery address" rows="4" required></textarea>
+
+    <label for="orderLocation">Select Delivery Location</label>
+    <select id="orderLocation" required>
+      <option value="">Choose your location</option>
+      <option value="Safilguda">Safilguda</option>
+      <option value="Neredmet">Neredmet</option>
+      <option value="Moulali">Moulali</option>
+      <option value="Anandbagh">Anandbagh</option>
+      <option value="Malkajgiri">Malkajgiri</option>
+    </select>
+  </form>
+</section>
+
+
+
+<section class="reviews-section" id="reviews">
+
+  <div class="section-wrap">
+
+    <div class="section-heading">
+
+      <p class="eyebrow">KIND WORDS</p>
+
+      <h2>Customer Reviews</h2>
+
+      <p>Great food is even better when shared.</p>
+
+    </div>
+
+    <div class="review-grid">
+
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>
+          Fresh, tasty and filling. A lovely way to start the day!
+        </p>
+        <strong>Healthy food lover</strong>
+      </article>
+
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>
+          Loved the fruit toppings and the generous bowl.
+          Will order again.
+        </p>
+        <strong>Happy customer</strong>
+      </article>
+
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>
+          A delicious snack option when I want something wholesome.
+        </p>
+        <strong>Regular customer</strong>
+      </article>
+
+    </div>
+
+    <p class="demo-note">
+      Sample reviews shown for design preview.
+      Replace them with genuine customer reviews.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="feedback-section section-wrap" id="feedback">
+
+  <div class="feedback-intro">
+
+    <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+
+    <h2>
+      Your Feedback<br>
+      <em>Makes Us Better.</em>
+    </h2>
+
+    <p>
+      Tell us about your experience with HealthyFitBowl.
+    </p>
+
+  </div>
+
+  <form class="feedback-form" id="feedbackForm">
+
+    <label for="customerName">Your name</label>
+
+    <input
+      id="customerName"
+      name="name"
+      type="text"
+      placeholder="Enter your name"
+      required
+    >
+
+    <label for="customerRating">Your rating</label>
+
+    <select id="customerRating" name="rating" required>
+
+      <option value="">Choose a rating</option>
+      <option>★★★★★ - Excellent</option>
+      <option>★★★★ - Very good</option>
+      <option>★★★ - Good</option>
+      <option>★★ - Fair</option>
+      <option>★ - Needs improvement</option>
+
+    </select>
+
+    <label for="customerMessage">Your feedback</label>
+
+    <textarea
+      id="customerMessage"
+      name="message"
+      rows="4"
+      placeholder="Share your thoughts..."
+      required
+    ></textarea>
+
+    <button class="primary-btn" type="submit">
+      Send Feedback →
+    </button>
+
+    <p class="form-note" id="feedbackStatus">
+      Feedback demo.
+    </p>
+
+  </form>
+
+</section>
+
+</main>
+<!-- BUSINESS OWNER DETAILS -->
+<section class="owner-section section-wrap" id="about-owner">
+  <div class="section-heading">
+    <p class="eyebrow">ABOUT OUR BUSINESS</p>
+    <h2>Meet the Owner</h2>
+    <p>Healthy food, healthy lifestyle.</p>
+  </div>
+
+  <div class="owner-card">
+    <h3>Guggilla Pradeep</h3>
+    <p><strong>Business:</strong> HealthyFitBowl</p>
+    <p><strong>Phone:</strong>
+      <a href="tel:9381818014">9381818014</a>
+    </p>
+    <p><strong>Email:</strong>
+      <a href="mailto:pradeepguggilla@gmail.com">pradeepguggilla@gmail.com</a>
+    </p>
+    <p><strong>Address:</strong> Old Safilguda, Malkajgiri</p>
+    <p><strong>Morning Hours:</strong> 6 AM – 10 AM</p>
+    <p><strong>Evening Hours:</strong> 4 PM – 8 PM</p>
+  </div>
+</section>
+
+
+<footer class="footer">
+
+  <a class="brand footer-brand" href="#home">
+    🌿 Healthy<span>Fit</span>Bowl
+  </a>
+
+  <p>
+    Eat better. Feel great.
+    © <span id="year"></span> HealthyFitBowl.
+  </p>
+
+  <a href="#home">Back to top ↑</a>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
